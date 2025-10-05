@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang = "en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title> Silly Ocean </title>
+
+    <link rel="stylesheet" href="main.css">
+
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Permanent+Marker&family=Sevillana&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Parkinsans:wght@300..800&family=Permanent+Marker&family=Sevillana&display=swap" rel="stylesheet">
+
+    <script src="javascript.js" defer></script>
+
+</head>
+
+<body>
+
+    <header id = "inceput"> 
+        <!-- <h1> ~The Ocean~ </h1> -->
+        <section id="auth-section">
+            <h3>User Authentication</h3>
+            <form id="auth-form">
+                <div id="form-content">
+                  <label for="username">Username:</label>
+                  <input type="text" id="username" placeholder="Enter your username" required>
+                  <label for="password">Password:</label>
+                  <input type="password" id="password" placeholder="Enter your password" required>
+                </div>
+                <button type="submit" id="auth-submit">Login</button>
+              </form>
+              <button id="toggle-auth-mode">Switch to Register</button>
+            </section>
+            <div id="welcome-message" style="display: none;">
+              <p>Welcome, <span id="user-name"></span>!</p>
+              <button id="logout-button">Logout</button>
+            </div>                
+        
+        <div class = "text">
+            <span> ~ </span>
+            <span> T </span>
+            <span> h </span>
+            <span> e </span>
+            <span> &nbsp; </span>
+            <span> &nbsp; </span>
+            <span> O </span>
+            <span> c </span>
+            <span> e </span>
+            <span> a </span>
+            <span> n </span>
+            <span> ~ </span>
+        </div>
+        <p id = "par1"> "A smooth sea never made a skilled sailor" ~ Franklin D. Roosevelt </p>
+    </header>
+
+    <nav>
+        <ul class = "meniu">
+            <li> 
+                <a href = "main.html"> Home </a>
+            </li>
+
+            <li>
+                <a href = "dumbo_octopus.html"> Dumbo Octopus </a>
+                <ul class = "submeniu">
+                    <li><a href = "dumbo_octopus.html#informatii"> General Facts </a></li>
+                    <li><a href = "dumbo_octopus.html#video"> Video </a></li>
+                    <li><a href = "dumbo_octopus.html#tabel"> Species </a></li>
+                    <li><a href = "dumbo_octopus.html#fun_fact"> Fun Facts </a></li>
+                    <li><a href = "dumbo_octopus.html#galerie"> Gallery </a></li>
+                </ul>
+            </li>
+
+            <li> 
+                <a href = "sea_angel.html"> Sea Angel </a>
+                <ul class = "submeniu">
+                    <li><a href = "sea_angel.html#informatii"> General Facts </a></li>
+                    <li><a href = "sea_angel.html#video"> Video </a></li>
+                    <li><a href = "sea_angel.html#tabel"> Facts Overview </a></li>
+                    <li><a href = "sea_angel.html#fun_fact"> Fun Facts </a></li>
+                    <li><a href = "sea_angel.html#galerie"> Gallery </a></li>
+                </ul>
+            </li>
+
+            <li>
+                <a href = "leaf_sheep_sea_slug.html"> Leaf Sheep Sea Slug </a>
+                <ul class = "submeniu">
+                    <li><a href = "leaf_sheep_sea_slug.html#informatii"> General Facts </a></li>
+                    <li><a href = "leaf_sheep_sea_slug.html#video"> Video </a></li>
+                    <li><a href = "leaf_sheep_sea_slug.html#harta"> Map </a></li>
+                    <li><a href = "leaf_sheep_sea_slug.html#fun_fact"> Fun Facts </a></li>
+                    <li><a href = "leaf_sheep_sea_slug.html#galerie"> Gallery </a></li>
+                </ul>
+            </li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id = "introducere">
+            <article id = "par2"> 
+                The ocean is a huge body of saltwater that covers about 71 percent of Earth's surface. Despite its size and impact on the lives of every organism on Earth, the ocean remains a mystery. More than 80 percent of the ocean has not been mapped, explored, or even seen by humans. A far greater percentage of the surfaces of the moon and the planet Mars has been mapped and studied than of our own ocean floor. Obviously, this means that the ocean hides many unique creatures, some of which you are going to find out about today!
+            </article>
+
+            <section id="select-animal">
+                <select id="animal-select">
+                    <option value="">Please choose an animal</option>
+                    <option value="dumbo-octopus">Dumbo Octopus</option>
+                    <option value="sea-angel">Sea Angel</option>
+                    <option value="leaf-sheep">Leaf Sheep Sea Slug</option>
+                </select>
+                <div id="animal-description">
+                    Please select an animal from the list.
+                </div>
+                <!-- <div id="animal-details" style="margin-top: 20px; display: none;">
+                  <h4 id="animal-name"></h4>
+                  <p id="animal-description"></p>
+                  <p><strong>Habitat:</strong> <span id="animal-habitat"></span></p>
+                  <img id="animal-image" alt="" style="max-width: 300px; display: none;" />
+                </div> -->
+            </section>
+                       
+        <section>
+            <h3> Are you ready? </h3>
+
+            <input type = "checkbox" id = "trigger">
+            <label for = "trigger" id="exploring-text"> Let's get exploring! </label>
+
+            <div id="clock-container"></div>
+
+            <img src = "peste2.png" alt = "fish" class = "fish">
+        </section>
+    </main>
+
+    <footer>    
+        <h3> Contact: </h3>
+
+        <section id = "socialmedia">
+            <ul>
+                <li> Telefon: <span> +40727428503 </span></li>
+                <li> Email: <span> draghici.bianca1975@gmail.com </span></li>
+                <li> Instagram: <a href = "https://www.instagram.com/uh.bubu/" target="_blank"> @uh.bubu</a> </li>
+            </ul>
+        </section>
+    </footer>
+    
+</body>
+
+</html>

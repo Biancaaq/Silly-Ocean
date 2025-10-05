@@ -1,0 +1,20 @@
+[
+  {
+    "id": "dumbo-octopus",
+    "name": "Dumbo Octopus",
+    "description": "A rare deep-sea octopus known for its ear-like fins.",
+    "habitat": "Deep oceans"
+  },
+  {
+    "id": "sea-angel",
+    "name": "Sea Angel",
+    "description": "A swimming snail with a transparent body.",
+    "habitat": "Arctic and Antarctic oceans"
+  },
+  {
+    "id": "leaf-sheep",
+    "name": "Leaf Sheep Sea Slug",
+    "description": "A tiny sea slug capable of photosynthesis.",
+    "habitat": "Shallow tropical waters"
+  }
+]

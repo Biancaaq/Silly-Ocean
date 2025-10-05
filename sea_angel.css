@@ -1,0 +1,478 @@
+html, body {
+    margin: 0;               
+    padding: 0;             
+    height: 100%; 
+    overflow-x: hidden;   
+} 
+
+body {
+    font-family: 'Arial', sans-serif; 
+    background-color: #e8f4f8; 
+    color: #333; 
+    line-height: 1.6; 
+}
+
+header {
+    background-color: transparent;
+    padding: 20px;
+    text-align: center; 
+}
+
+header > p {
+    color: #5185A6;
+    font-size: 2em;
+    font-family: "Parkinsans";
+}
+
+header > h1 {
+    color: white;
+    font-size: 5em;
+    margin: 0;
+    position: relative;
+    margin-top: 70px;
+    animation: glow 1.5s infinite alternate; 
+}
+
+@keyframes glow {
+    0% {
+        text-shadow: -2px 5px 2px #345D7E, 0 0 5px #508AA8, 0 0 10px #73AED6; 
+        color: #FFFFFF; 
+    }
+    50% {
+        text-shadow: -2px 5px 2px #508AA8, 0 0 15px #73AED6, 0 0 30px #A8D7F0;
+        color: #D4F1F9; 
+    }
+    100% {
+        text-shadow: -2px 5px 2px #73AED6, 0 0 10px #A8D7F0, 0 0 20px #FFFFFF;
+        color: #FFFFFF; 
+    }
+}
+
+h2 {
+    font-family: "Parkinsans";
+    color: white;
+    text-align: center;
+}
+
+h3 {
+    color:#003366;
+    text-align: center;
+    font-family: "Parkinsans";
+    font-weight: 500;
+}
+
+p {
+    color: #5185A6;
+}
+
+nav {
+    height: 50px;
+    position: fixed;
+    top: 0;
+    z-index: 1000;
+    width: 100%;
+    margin: 0px;
+}
+
+nav > ul, li{
+    text-decoration: none;
+    list-style: none;
+}
+
+nav > ul {
+  list-style-type: none;
+}
+
+nav > ul > li {
+  display: inline;
+  margin: 0;
+}
+
+nav a {
+  text-decoration: none;
+  color: #003366; 
+  font-weight: bold;
+  font-size: 2.5em;
+  display: block;
+  text-decoration: none;
+  transition: background-color 1s, color 1.5s, font-size 2s;
+  background-color: rgba(200, 200, 200, 0.2);
+  padding: 20px;
+}
+
+tr:nth-child(n+2):hover{
+    background-color:#5185A6;
+  }
+
+nav a:hover {
+  color: white; 
+}
+
+/* */
+nav > ul.meniu > li {
+    position: relative;
+    flex-grow: 1;
+    text-align: center;
+}
+  
+nav  > ul.meniu > li > ul.submeniu {
+    /* display: none; */ 
+    display: block; /* */
+    position: absolute; /* */
+    top: 100%;/* */
+    left: 0; /* */
+    right: 0; /* */
+    visibility: hidden; /* */
+    opacity: 0; /* */
+    background-color:#bcdcea;
+    list-style: none;
+    z-index: 100;
+    transition: visibility 0.3s, opacity 0.3s; /* */
+    padding: 0;/* */
+    margin: 0;/* */
+}
+  
+nav  > ul.meniu > li:hover > ul.submeniu {
+    display: block;
+    visibility: visible;/* */
+    opacity: 1; /* */
+}
+
+/* */
+nav > ul.meniu > li > ul.submeniu > li {
+    text-align: center;
+    padding: 10px;
+    border-bottom: 1px solid #003366; 
+}
+
+nav > ul.meniu > li > ul.submeniu > li:hover {
+    border:1px solid #003366;
+}
+
+/* */
+nav > ul.meniu > li > ul.submeniu > li > a {
+    font-size: 3em; 
+    text-decoration: none;
+    color: #003366;
+    padding: 5px 10px;
+    display: block;
+}
+
+nav > ul.meniu > li > ul.submeniu > li:hover > a {
+    color: white;
+}
+
+ul.meniu {
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-around;
+    margin: 0;
+    padding: 0;
+}
+
+.meniu > li > a::after {
+    content:  "𓆟";
+}
+
+.submeniu > li > a::after {
+    content: "⋆｡˚";
+}
+
+.submeniu > li > a::before {
+    content: "⋆｡˚";
+}
+
+ul.meniu > li {
+    position: relative;
+    flex-grow: 1;
+    text-align: center;
+}
+
+.submeniu {
+    font-size: 0.6vw;
+    padding: 0;
+}
+
+#informatii {
+    grid-area: a;
+    justify-content: center;
+    font-size: 1.5vw;
+}
+
+#fun_fact {
+    grid-area: b;
+}
+
+#tabel {
+    grid-area: c;
+    margin-top: 180px;
+}
+
+#video {
+    grid-area: d;
+}
+
+#galerie {
+    grid-area: e;
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.aranjare_poze1 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-gap: 50px;
+    justify-content: center;
+    text-align: center;
+    color: #5185A6;
+}
+
+.aranjare_poze1 .aranjare_poze2 {
+    grid-column: 1 / -1;
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    color: #5185A6;
+}
+
+.aranjare_poze2 {
+    display: flex;
+    justify-content: center; /* Centrează imaginile orizontal pe ecrane mari */
+    align-items: center;
+    gap: 30px; /* Spațiu între imagini pe ecrane mari */
+}
+
+.aranjare_main {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    grid-template-areas: 
+    "a a a c c"
+    "d d d b b "
+    "e e e e e";
+    grid-gap: 100px;
+    padding: 10px;
+    margin: 50px;
+} 
+
+ol li {
+    list-style-type: decimal;
+}
+
+table, td {
+    text-align: center;
+}
+
+.aranjare_main > #fun_fact {
+    padding-left: 100px;
+    padding-right: 100px;
+    margin-left: 0px;
+    text-align: center;
+    color: #5185A6;
+    font-size: 1.5em;
+    margin-top: 50px;
+}
+
+.aranjare_main > #tabel > table {
+    text-align: center;
+    font-size: 1.5em;
+    padding: 20px;
+    color:#003366;
+}
+
+figure {
+    width: 300px;
+    height: auto;
+    transition: transform 0.5s ease-in-out; 
+}
+  
+figure:hover {
+    animation: rotate-and-scale 0.8s ease-in-out forwards; 
+} 
+
+@keyframes rotate-and-scale {
+    0% {
+      transform: rotate(0deg) scale(1); 
+    }
+    50% {
+      transform: rotate(360deg) scale(1);
+    }
+    100% {
+      transform: rotate(360deg) scale(1.2);
+    }
+}
+  
+main h3 {
+    animation: pulse 1.5s infinite;
+}
+  
+@keyframes pulse {
+    0% {
+      transform: scale(1);
+      opacity: 1; 
+    }
+    50% {
+      transform: scale(1.1); 
+      opacity: 0.8; 
+    }
+    100% {
+      transform: scale(1);
+      opacity: 1; 
+    }
+}
+
+footer {
+    color: white;
+    background-color: rgba(0, 0, 0, 0.2);
+    margin: 0;
+    padding: 0;
+}
+
+footer > section > ul > li > a {
+    text-decoration: none;
+    color:rgb(210, 255, 240);
+}
+
+footer > section > ul > li > a:active {
+    color:aqua;
+}
+
+footer > section > ul > li > span {
+    color:rgb(210, 255, 240);
+}
+
+footer > section > ul {
+    font-size: 1.5em;
+    display: flex;
+    flex-flow: row nowrap;
+    justify-content: space-evenly;
+    margin-bottom: 0;
+    margin-top: 0;
+}
+
+footer > h3 {
+    font-size: 2em;
+    color: white;
+    margin-top: 30px;
+    text-align: center;
+}   
+
+@media screen and (max-width: 768px) {
+    header > h1 {
+        font-size: 3em;
+        margin-top: 50px;
+    }
+
+    main, section, article, .aranjare_main, .aranjare_poze, #tabel {
+        overflow: auto;
+    }
+
+    header{
+        margin-top: 70px;
+    }
+
+    header > p {
+        font-size: 1.5em;
+    }
+
+    nav > ul {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    nav a {
+        font-size: 1.8em;
+        padding: 10px;
+    }
+
+    .aranjare_main {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "a"
+            "b"
+            "c"
+            "d"
+            "e";
+        grid-gap: 50px;
+        margin: 20px;
+    }
+
+    .aranjare_poze1 {
+        grid-template-columns: 1fr;
+        grid-gap: 30px;
+        justify-items: center;
+    }
+
+    .aranjare_poze2 {
+        flex-direction: column;
+        align-items: center; 
+        gap: 20px; 
+    }
+
+    #tabel > table {
+        font-size: 1em;
+        width: 100%;
+    }
+
+    #informatii {
+        font-size: 1.5em;
+    }
+
+    #video > iframe {
+        width: 335px;
+    }
+
+    h3 {
+        font-size: 0.8em;
+    }
+
+    main, section, article, .aranjare_main, .aranjare_poze, #tabel {
+        overflow: auto;
+    }
+
+    p {
+        font-size: 1em;
+    }
+}
+
+@media screen and (max-width: 480px) {
+    header > h1 {
+        font-size: 2.5em;
+    }
+
+    nav a {
+        font-size: 1.5em;
+        padding: 5px;
+    }
+
+    .aranjare_main {
+        grid-template-columns: 1fr;
+        grid-gap: 20px;
+    }
+
+    .aranjare_poze1 {
+        grid-template-columns: 1fr;
+        grid-gap: 20px;
+        justify-items: center;
+    }
+
+    .aranjare_poze2 {
+        flex-direction: column;
+        align-items: center; 
+        gap: 20px; 
+    }
+
+    #tabel > table {
+        overflow-x: auto;
+    }
+
+    footer > section > ul {
+        font-size: 1em;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    footer > h3 {
+        font-size: 1.2em;
+    }
+}
